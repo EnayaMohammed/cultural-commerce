@@ -1,7 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactStrictMode: true,
+  images: {
+    domains: ['localhost', 'your-domain.com'], // Add your image domains here
+  },
+  // Add any other Next.js configuration here
 };
 
 export default nextConfig;
